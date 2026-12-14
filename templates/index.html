@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume-to-Job Matcher</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Resume-to-Job Matcher</h1>
+
+      <p>Upload your resume to find matching job opportunities.</p>
+
+      <form action="/match" method="POST" enctype="multipart/form-data">
+        <label for="resume">Select your resume:</label>
+        <input
+          type="file"
+          id="resume"
+          name="resume"
+          accept=".pdf,.txt"
+          required
+        />
+
+        <button type="submit">Find Matching Jobs</button>
+      </form>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Matching Jobs</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Your Top 5 Matching Jobs</h1>
+
+        {% for job, score in ranked_jobs %}
+            <div class="card">
+                <h2>{{ job[1] }}</h2>
+                <p>Agency: {{ job[2] }}</p>
+                <p>Location: {{ job[4] }}</p>
+                <p>Similarity: {{ "%.2f"|format(score * 100) }}%</p>
+                <a href="{{ job[5] }}" target="_blank">View Job Posting</a>
+            </div>
+        {% endfor %}
+
+        <a href="/">Upload Another Resume</a>
+
+    </div>
+
+</body>
+</html>

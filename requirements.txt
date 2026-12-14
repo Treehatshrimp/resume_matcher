@@ -1,0 +1,6 @@
+requests
+pypdf
+scikit-learn
+flask
+pytest
+python-dotenv
