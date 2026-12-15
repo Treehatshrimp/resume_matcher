@@ -339,3 +339,10 @@ flowchart TD
     J --> K
     K --> L
 ```
+
+## Run with Docker Hub
+
+Pull the image:
+
+```bash
+docker pull zeromax000/resume-matcher:latest
